@@ -1,7 +1,7 @@
 // import XXXX from ".../YYYY"
 // import * as allesVonTest from "./test"; Alternative mit Punkt arbeiten siehe Zeile 8
 
-import { testAlert, testString } from "./test";
+import { dateTest, testAlert, testString } from "./test";
 import beispielFunction from "./test2";
 
 alert("Hallo Welt");
@@ -16,3 +16,5 @@ beispielFunction();
 //const b= obj.b;
 //Destructuring:
 //const { a, b } = obj;
+
+console.log(dateTest(new Date()));
